@@ -1,0 +1,6 @@
+AirSimNH/
+AirSimNH.zip
+prefix/
+*.log
+__pycache__/
+.venv/
